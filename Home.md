@@ -1,3 +1,3 @@
 Welcome to the Regulus wiki!
 
-[機能仕様]
+[[機能仕様]]
